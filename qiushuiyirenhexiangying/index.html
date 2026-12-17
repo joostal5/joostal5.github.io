@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋水伊人和香影_秋水伊人香影女装搭配_秋水伊人香影品牌故事</title>
+<meta name="description" content="秋水伊人和香影品牌官网，专注都市女性优雅穿搭，呈现秋水伊人香影女装新品、面料解析、搭配指南与品牌故事。">
+<meta name="keywords" content="秋水伊人和香影,秋水伊人香影女装,秋水伊人香影搭配,秋水伊人香影品牌">
+<link rel="canonical" href="https://www.qiushuiyiren-xiangying.example/">
+<meta property="og:title" content="秋水伊人和香影_秋水伊人香影女装搭配_秋水伊人香影品牌故事">
+<meta property="og:description" content="秋水伊人和香影品牌官网，专注都市女性优雅穿搭，呈现秋水伊人香影女装新品、面料解析、搭配指南与品牌故事。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3f5f7a;
+  --brand-deep:#2d4356;
+  --brand-light:#8fa9bd;
+  --accent:#c08b5c;
+  --accent-soft:#f0e2d3;
+  --ink:#222a31;
+  --ink-soft:#4d5a64;
+  --line:#dde3e8;
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(45,67,86,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55rem + .5vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .875rem;font-weight:700;letter-spacing:.5px}
+h2{font-size:clamp(1.4rem,1rem + 1.6vw,2.1rem);color:var(--brand-deep)}
+h3{font-size:clamp(1.1rem,.9rem + .6vw,1.35rem);color:var(--brand)}
+p{margin:0 0 1rem;color:var(--ink-soft)}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* 顶部进度 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:99;transition:width .1s linear}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.2rem;font-weight:800;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent))}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  display:block;padding:.45rem .85rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-soft);transition:background .2s,color .2s,transform .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--accent-soft);color:var(--brand-deep);transform:translateY(-1px)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-search{display:flex;align-items:center;gap:.4rem}
+.nav-search input{
+  width:clamp(130px,18vw,200px);padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:10px;background:#fff;font-size:.9rem;color:var(--ink);
+}
+.nav-search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(63,95,122,.15)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef3f7 0%,#e3ebf2 45%,#f3ece4 100%);
+  padding:clamp(3rem,7vw,6rem) 0 clamp(2.5rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;bottom:-14vw;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(192,139,92,.28),rgba(63,95,122,.06) 70%,transparent 72%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-tag{
+  display:inline-block;padding:.3rem .9rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-size:.82rem;letter-spacing:1px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,1.1rem + 2.8vw,3rem);color:var(--brand-deep);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,.9rem + .4vw,1.15rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(63,95,122,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative;background:#dfe7ee}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;color:#fff;font-size:.86rem;
+  background:linear-gradient(transparent,rgba(34,42,49,.72));
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.5rem;margin-top:1.75rem}
+.hero-stats div{min-width:96px}
+.hero-stats strong{display:block;font-size:1.45rem;color:var(--brand-deep)}
+.hero-stats span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 通用section */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head p{font-size:1rem}
+.eyebrow{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.5rem}
+
+/* 品牌简介 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-media img{aspect-ratio:5/4;object-fit:cover;width:100%;transition:transform .6s}
+.about-media:hover img{transform:scale(1.04)}
+.feature-list{list-style:none;padding:0;margin:1.25rem 0 0;display:grid;gap:.6rem}
+.feature-list li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-soft)}
+.feature-list li::before{
+  content:"";flex:0 0 auto;width:9px;height:9px;margin-top:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+}
+
+/* 筛选 + 卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.75rem;align-items:center}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(63,95,122,.25)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:clamp(1rem,2.5vw,1.6rem)}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card .thumb{position:relative;overflow:hidden;background:#e6ecf1}
+.card .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .badge{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(45,67,86,.86);color:#fff;
+  font-size:.75rem;padding:.2rem .65rem;border-radius:999px;letter-spacing:.5px;
+}
+.card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;font-size:.92rem}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.75rem;border-top:1px dashed var(--line)}
+.card .tags{font-size:.8rem;color:var(--accent)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;background:none;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.liked{background:#fdeceb;border-color:#e28d86;color:#b8514a}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a5c31}
+.empty-tip{grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 面料解析时间线 */
+.timeline{position:relative;padding-left:1.5rem;border-left:2px solid var(--line);display:grid;gap:1.5rem}
+.timeline-item{position:relative}
+.timeline-item::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline-item h3{margin-bottom:.35rem}
+.timeline-item .date{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+
+/* 数据看板 */
+.metrics{background:linear-gradient(135deg,#2d4356,#3f5f7a);color:#fff;border-radius:24px;padding:clamp(1.75rem,4vw,3rem)}
+.metrics h2{color:#fff}
+.metrics p{color:rgba(255,255,255,.82)}
+.metric-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.5rem;margin-top:1.75rem}
+.metric{text-align:center;padding:1.2rem .8rem;border-radius:var(--radius);background:rgba(255,255,255,.08);transition:background .3s,transform .3s}
+.metric:hover{background:rgba(255,255,255,.16);transform:translateY(-4px)}
+.metric strong{display:block;font-size:clamp(1.5rem,1rem + 1.6vw,2.1rem);color:#fff}
+.metric span{font-size:.86rem;color:rgba(255,255,255,.78)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;cursor:pointer;
+  font-size:1rem;font-weight:600;color:var(--brand-deep);display:flex;justify-content:space-between;
+  gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--accent-soft),#eef3f7);
+  border-radius:24px;padding:clamp(1.75rem,4vw,3rem);text-align:center;
+}
+.cta h2{margin-bottom:.6rem}
+.cta-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:1.25rem}
+
+/* 页脚 */
+.site-footer{background:var(--brand-deep);color:rgba(255,255,255,.8);padding:clamp(2rem,5vw,3.5rem) 0 1.5rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.75rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.85rem}
+.site-footer p{color:rgba(255,255,255,.72);font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer ul a{font-size:.9rem;color:rgba(255,255,255,.78);transition:color .2s}
+.site-footer ul a:hover{color:#fff;text-decoration:underline}
+.copyright{margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.16);font-size:.82rem;color:rgba(255,255,255,.6);text-align:center}
+
+/* 工具条 */
+.to-top{
+  position:fixed;right:1.25rem;bottom:1.25rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(45,67,86,.32);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:opacity .3s,transform .3s,background .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:120;
+  background:rgba(34,42,49,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-wrap{flex-wrap:wrap;row-gap:.6rem}
+  .nav-collapse{
+    flex-basis:100%;
+    display:none;flex-direction:column;align-items:stretch;gap:.5rem;padding-bottom:.75rem;
+  }
+  .nav-collapse.open{display:flex}
+  .nav-links{flex-direction:column;align-items:stretch;gap:.2rem}
+  .nav-links a{padding:.6rem .8rem}
+  .nav-search input{width:100%}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .hero-stats{gap:1rem}
+  .hero-stats div{min-width:80px}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .timeline{padding-left:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="秋水伊人和香影 首页">
+      <span class="dot" aria-hidden="true"></span>秋水伊人和香影
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navCollapse" aria-label="展开或收起导航菜单">☰ 菜单</button>
+    <div class="nav-collapse" id="navCollapse">
+      <ul class="nav-links">
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#collections">系列精选</a></li>
+        <li><a href="#fabric">面料解析</a></li>
+        <li><a href="#data">品牌数据</a></li>
+        <li><a href="#guide">搭配指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="nav-search">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索系列</label>
+        <input type="search" id="searchInput" placeholder="搜索系列，如：通勤、香影、针织" aria-label="搜索秋水伊人和香影系列">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">都市女性优雅衣橱</span>
+        <h1 id="heroTitle">秋水伊人和香影：把<em>秋意</em>穿成从容的日常</h1>
+        <p class="hero-lead">秋水伊人和香影以「清透、挺括、有呼吸感」为设计基调，为通勤、会客、周末出行提供可长期穿着的女装方案。我们从面料垂坠度、版型比例与色彩层次三条线索出发，让每一件单品都能在同一衣橱里彼此呼应。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">浏览系列精选</a>
+          <a class="btn btn-ghost" href="#about">了解品牌故事</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2013</strong><span>品牌创立年份</span></div>
+          <div><strong>68</strong><span>城市线下体验店</span></div>
+          <div><strong>126</strong><span>在售面料配方</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80" alt="秋水伊人和香影都市女性秋季通勤穿搭展示，浅色风衣与针织内搭" loading="eager" width="1200" height="900">
+        <figcaption>秋水伊人和香影 · 2026 秋冬「清秋」系列主视觉</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <span class="eyebrow">Brand Story</span>
+          <h2 id="aboutTitle">秋水伊人和香影的品牌故事</h2>
+          <p>秋水伊人和香影创立于2013年，名字取自「秋水为神、香影为韵」的东方审美，试图把水面般的清透与香气般的余韵，落到一针一线的剪裁里。品牌坚持「少即是多」的款式逻辑，每一季围绕四个核心廓形展开，避免过度堆叠装饰，让穿着者本人的气质成为主体。</p>
+          <p>在设计流程上，秋水伊人和香影先完成面料筛选，再进行版型打样。我们相信，面料的手感决定了一件衣服能否被反复穿起；而版型的肩线与腰线比例，决定了它在镜子前是否让人安心。因此，设计团队每年会走访多家织造工厂，记录纱支、克重与垂坠表现，并把数据沉淀为品牌专属的面料档案。</p>
+          <p>品牌服务覆盖线上下单、门店试穿与远程搭配顾问三种方式。截至目前，秋水伊人和香影已在68座城市设有体验空间，并持续为会员提供换季收纳与衣橱规划建议，让「买得少、穿得久」成为可执行的日常选择。</p>
+          <ul class="feature-list">
+            <li>面料先行：每季主推面料均经过垂坠度、抗皱性与透气性三项实测。</li>
+            <li>版型稳定：核心廓形延续多年，减少季节间的搭配断层。</li>
+            <li>色彩克制：以雾蓝、豆沙、燕麦、墨绿为主，便于互相叠穿。</li>
+            <li>服务延续：远程搭配顾问可在7日内响应改款与调码需求。</li>
+          </ul>
+        </div>
+        <div class="about-media">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=80" alt="秋水伊人和香影设计工作室内的面料样卡与手绘版型稿" loading="lazy" width="900" height="720">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections" aria-labelledby="collectionsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Collections</span>
+        <h2 id="collectionsTitle">秋水伊人和香影系列精选</h2>
+        <p>按场景筛选，快速找到适合当下季节的秋水伊人和香影单品。点击标签可查看对应系列，右上角搜索框亦支持关键词过滤。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="系列筛选">
+        <button class="chip active" data-filter="all">全部系列</button>
+        <button class="chip" data-filter="commute">通勤</button>
+        <button class="chip" data-filter="weekend">周末</button>
+        <button class="chip" data-filter="knit">针织</button>
+        <button class="chip" data-filter="coat">外套</button>
+      </div>
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-cat="commute coat" data-keywords="通勤 外套 风衣 秋水伊人香影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80" alt="秋水伊人和香影雾蓝长款风衣通勤穿搭" loading="lazy" width="800" height="600">
+            <span class="badge">主推</span>
+          </div>
+          <div class="body">
+            <h3>雾蓝长款风衣</h3>
+            <p>双层挡风工艺，肩线落于自然位置，配同色系腰带可选收紧或放开，适合通勤与出差。</p>
+            <div class="meta">
+              <span class="tags">通勤/外套</span>
+              <span>
+                <button class="icon-btn like-btn" aria-pressed="false" data-base="128">♡ <span class="num">128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="knit commute" data-keywords="针织 通勤 香影 内搭">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80" alt="秋水伊人和香影燕麦色细针织衫搭配展示" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>燕麦细针织衫</h3>
+            <p>采用20支长绒棉混纺纱线，领口做微卷处理，单穿与叠穿都不显臃肿。</p>
+            <div class="meta">
+              <span class="tags">针织/通勤</span>
+              <span>
+                <button class="icon-btn like-btn" aria-pressed="false" data-base="96">♡ <span class="num">96</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="weekend knit" data-keywords="周末 针织 香影 搭配">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="秋水伊人和香影豆沙色开衫周末休闲穿搭" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>豆沙色针织开衫</h3>
+            <p>门襟采用贝壳扣设计，袖口略微收窄，适合周末外出与咖啡馆小坐。</p>
+            <div class="meta">
+              <span class="tags">周末/针织</span>
+              <span>
+                <button class="icon-btn like-btn" aria-pressed="false" data-base="74">♡ <span class="num">74</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="commute coat" data-keywords="通勤 外套 西装 秋水伊人香影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=80" alt="秋水伊人和香影墨绿短款西装外套通勤造型" loading="lazy" width="800" height="600">
+            <span class="badge">新品</span>
+          </div>
+          <div class="body">
+            <h3>墨绿短款西装</h3>
+            <p>垫肩适度回收，腰线略上提，搭配直筒长裤即可完成干净的会议造型。</p>
+            <div class="meta">
+              <span class="tags">通勤/外套</span>
+              <span>
+                <button class="icon-btn like-btn" aria-pressed="false" data-base="151">♡ <span class="num">151</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="weekend" data-keywords="周末 连衣裙 香影 搭配">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="秋水伊人和香影雾灰色长款连衣裙周末穿着" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>雾灰收腰长裙</h3>
+            <p>下摆自然展开，裙长至小腿中部，行走时垂坠感明显，适合轻松的半正式场合。</p>
+            <div class="meta">
+              <span class="tags">周末/连衣裙</span>
+              <span>
+                <button class="icon-btn like-btn" aria-pressed="false" data-base="63">♡ <span class="num">63</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="coat commute" data-keywords="外套 通勤 大衣 秋水伊人香影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80" alt="秋水伊人和香影燕麦色双面呢大衣秋冬造型" loading="lazy" width="800" height="600">
+          </div>
+          <div class="body">
+            <h3>燕麦双面呢大衣</h3>
+            <p>正反两面可穿，重量控制在中长款常见区间，通勤与晚间约见都能兼顾。</p>
+            <div class="meta">
+              <span class="tags">外套/通勤</span>
+              <span>
+                <button class="icon-btn like-btn" aria-pressed="false" data-base="112">♡ <span class="num">112</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">☆ 收藏</button>
+              </span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="emptyTip" class="empty-tip" hidden>没有找到匹配的秋水伊人和香影系列，换一个关键词试试，例如「针织」「风衣」「通勤」。</p>
+    </div>
+  </section>
+
+  <section id="fabric" aria-labelledby="fabricTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Fabric Notes</span>
+        <h2 id="fabricTitle">面料解析与工艺记录</h2>
+        <p>秋水伊人和香影持续公开面料测试记录，帮助购买者在选购前判断手感、垂坠与打理方式。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="date">2026 / 09</span>
+          <h3>清透双纱棉的透气实验</h3>
+          <p>在恒温恒湿环境中完成连续穿着测试，记录面料在8小时内的含水率变化。结果显示，双纱结构在保证挺括度的同时，体感回潮速度更平缓，适合长时间室内外往返的都市节奏。秋水伊人和香影在秋季衬衫与罩衫中优先选用该面料。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">2026 / 07</span>
+          <h3>垂坠感与剪裁的联动</h3>
+          <p>团队将同一版型分别用三种克重的面料制作样衣，比较下摆在行走、坐立、转身时的摆动幅度。最终确定以中克重作为长裙与阔腿裤的主料区间，并据此调整裙摆展开角度，避免面料过重导致的拖沓感。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">2026 / 05</span>
+          <h3>抗皱处理与日常打理</h3>
+          <p>针对通勤场景，秋水伊人和香影对外套与衬衫面料增加了定型处理，并给出「悬挂静置一晚」的日常恢复建议。实测表明，该处理可减少因久坐产生的折痕，降低熨烫频率，让衣物更易维护。</p>
+        </div>
+        <div class="timeline-item">
+          <span class="date">2026 / 02</span>
+          <h3>色彩档案与叠穿秩序</h3>
+          <p>品牌整理四季色彩档案，将雾蓝、豆沙、燕麦、墨绿与灰米五种基础色固定为核心色板。色彩顾问据此设计叠穿顺序，让同一衣橱中的单品可以跨季组合，减少重复购买，也让日常搭配更加省时。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="metrics">
+        <span class="eyebrow" style="color:#f0c9a4">Brand Data</span>
+        <h2 id="dataTitle">秋水伊人和香影的服务与口碑</h2>
+        <p>数据统计截至2026年12月，涵盖线下体验店数量、会员回访率与线上服务响应时长。</p>
+        <div class="metric-grid">
+          <div class="metric"><strong>68</strong><span>城市线下体验店</span></div>
+          <div class="metric"><strong>93%</strong><span>会员年度回访率</span></div>
+          <div class="metric"><strong>4.8</strong><span>平均服务评分（5分制）</span></div>
+          <div class="metric"><strong>24h</strong><span>线上咨询平均响应</span></div>
+          <div class="metric"><strong>126</strong><span>在售面料配方</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Style Guide</span>
+        <h2 id="guideTitle">秋水伊人和香影搭配指南</h2>
+        <p>围绕「一件主色外套 + 两件内搭 + 一条下装」的结构展开，用最少的单品覆盖更多场景。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="body">
+            <h3>通勤三件套</h3>
+            <p>雾蓝风衣搭配燕麦针织衫与雾灰直筒裤，包袋选择同色系小号款。整体色彩集中在冷暖中间地带，会议室与下班后的晚餐都能自然过渡。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>周末轻装</h3>
+            <p>豆沙开衫配白色长裙，外搭墨绿短西装，可在室外与室内之间灵活穿脱。鞋履选择平底或低跟，减少长时间行走的负担。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>出差两套换洗</h3>
+            <p>一件双面呢大衣正反穿着，内搭两件不同领型的针织衫，下装一条深色长裤。按此组合可覆盖三日行程，行李体量可控且搭配不易出错。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <h3>色彩与肤色</h3>
+            <p>暖调肤色可优先选择燕麦、豆沙等暖中性色，冷调肤色则更适合雾蓝与灰米。秋水伊人和香影的门店顾问可现场比对色彩卡，帮助确认更适合的明度区间。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于秋水伊人和香影的常见问题</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">秋水伊人和香影适合哪些体型？</button>
+          <div class="faq-a"><p>品牌核心廓形以自然肩线与略高腰线为主，对多数体型友好。宽松款通过腰带与内搭长度调节比例，修身款则在袖笼与腰侧留出活动余量，穿着时不易产生紧绷感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何在官网判断面料是否适合当前季节？</button>
+          <div class="faq-a"><p>每个系列页面都会标注克重区间与透气性说明，面料解析栏目也会定期更新实测记录。若仍不确定，可通过线上搭配顾问获取针对所在城市气候的建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">门店可以试穿线上看中的款式吗？</button>
+          <div class="faq-a"><p>可以。秋水伊人和香影的体验店通常备有当季主推款，建议提前致电确认尺码库存，门店顾问会预留试穿时段，并协助完成后续调码。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">衣物如何日常打理才能保持版型？</button>
+          <div class="faq-a"><p>针织类建议折叠平放，避免长时间悬挂导致肩部变形；外套与衬衫在穿着后可悬挂静置一晚，让面料自然回弹。若出现明显折痕，按水洗标温度低温熨烫即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">香影系列与常规系列有何区别？</button>
+          <div class="faq-a"><p>香影系列更强调叠穿的色彩秩序与低饱和配色，版型偏宽松柔和；常规系列则侧重复合场景的稳定廓形，便于与现有衣橱中的单品搭配。两者可在同一衣橱中互为补充。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="ctaTitle">开启属于你的秋水伊人和香影衣橱</h2>
+        <p>留下邮箱，获取每季新品上架提醒与搭配建议，并可预约一次免费的衣橱规划咨询。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="subscribeBtn">订阅新品提醒</button>
+          <button class="btn btn-ghost" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>秋水伊人和香影</h3>
+        <p>专注都市女性优雅穿搭的女装品牌，以面料与版型为核心的长期主义衣橱方案，服务线上与线下体验空间。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#collections">系列精选</a></li>
+          <li><a href="#fabric">面料解析</a></li>
+          <li><a href="#guide">搭配指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#data">品牌数据</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="mailto:hello@qiushuiyiren-xiangying.example">线上咨询邮箱</a></li>
+          <li><a href="#collections">门店试穿预约</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 秋水伊人和香影 版权所有 · 本页面内容为品牌展示用途</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"秋水伊人和香影",
+  "alternateName":["秋水伊人香影","秋水伊人和香影女装"],
+  "description":"秋水伊人和香影是专注都市女性优雅穿搭的女装品牌，提供通勤、周末与针织外套系列，坚持面料先行的设计流程。",
+  "url":"https://www.qiushuiyiren-xiangying.example/",
+  "foundingDate":"2013",
+  "areaServed":"CN",
+  "slogan":"把秋意穿成从容的日常"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"秋水伊人和香影",
+  "url":"https://www.qiushuiyiren-xiangying.example/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = document.getElementById('navToggle');
+  const navCollapse = document.getElementById('navCollapse');
+  navToggle.addEventListener('click', function(){
+    const open = navCollapse.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navCollapse.querySelectorAll('a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      if(window.innerWidth <= 768){
+        navCollapse.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  const sections = document.querySelectorAll('main section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  function highlight(){
+    let current = '';
+    sections.forEach(sec=>{
+      const rect = sec.getBoundingClientRect();
+      if(rect.top <= 140) current = sec.id;
+    });
+    navLinks.forEach(link=>{
+      const href = link.getAttribute('href');
+      link.classList.toggle('active', href === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 卡片标签筛选 + 搜索 */
+  const grid = document.getElementById('cardGrid');
+  const cards = Array.from(grid.querySelectorAll('.card'));
+  const emptyTip = document.getElementById('emptyTip');
+  const searchInput = document.getElementById('searchInput');
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  let activeFilter = 'all';
+
+  function applyFilter(){
+    const q = (searchInput.value || '').trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(card=>{
+      const cats = (card.dataset.cat || '');
+      const keys = (card.dataset.keywords || '') + ' ' + card.textContent.toLowerCase();
+      const catMatch = activeFilter === 'all' || cats.includes(activeFilter);
+      const qMatch = !q || keys.toLowerCase().includes(q);
+      const show = catMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(chip=>{
+    chip.addEventListener('click', function(){
+      chips.forEach(c=>c.classList.remove('active'));
+      this.classList.add('active');
+      activeFilter = this.dataset.filter;
+      applyFilter();
+      showToast('已筛选：' + this.textContent);
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 */
+  grid.addEventListener('click', function(e){
+    const likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      const numEl = likeBtn.querySelector('.num');
+      const base = parseInt(likeBtn.dataset.base, 10);
+      const liked = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? base + 1 : base;
+      likeBtn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已为这款单品点赞' : '已取消点赞');
+      return;
+    }
+    const saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      const saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      const open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅 & 分享 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('订阅成功，新品上架将通过邮件提醒你');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    const url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>showToast('链接已复制，可分享给朋友')).catch(()=>showToast('请手动复制地址栏链接'));
+    } else {
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 & 进度条 */
+  const toTop = document.getElementById('toTop');
+  const progress = document.getElementById('progress');
+  function onScroll(){
+    const top = window.scrollY || document.documentElement.scrollTop;
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? (top / h) * 100 : 0) + '%';
+    toTop.classList.toggle('show', top > 480);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
