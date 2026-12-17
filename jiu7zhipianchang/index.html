@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九7制片厂传媒免费版_在线影视制作工具_免费高清片源</title>
+<meta name="description" content="九7制片厂传媒免费版提供在线影视剪辑、片头模板、免费高清片源与团队协作能力，助力内容创作者低成本完成专业级影视制作。">
+<meta name="keywords" content="九7制片厂传媒免费版,在线影视制作,免费片源,影视剪辑工具">
+<meta name="author" content="九7制片厂传媒">
+<meta property="og:title" content="九7制片厂传媒免费版_在线影视制作工具_免费高清片源">
+<meta property="og:description" content="九7制片厂传媒免费版，在线影视制作与免费片源平台，剪辑、模板、协作一站式完成。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.jiuqi-films.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九7制片厂传媒",
+  "alternateName": "九7制片厂传媒免费版",
+  "url": "https://www.jiuqi-films.example/",
+  "logo": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=200&q=60",
+  "description": "九7制片厂传媒免费版是面向内容创作者的在线影视制作平台，提供剪辑、片源、模板与团队协作。",
+  "foundingDate": "2019-07-09",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江"
+  },
+  "sameAs": [
+    "https://weibo.com/jiuqifilms",
+    "https://www.bilibili.com/jiuqifilms"
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#16181f;
+  --ink-soft:#3d4250;
+  --muted:#6b7285;
+  --line:#e2e6ef;
+  --bg:#f7f8fc;
+  --card:#ffffff;
+  --brand:#2f5df0;
+  --brand-deep:#1c3fb8;
+  --accent:#f26b2e;
+  --accent-soft:#fff2ea;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,24,31,.08);
+  --shadow-lg:0 20px 60px rgba(22,24,31,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.3;letter-spacing:.01em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6em}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);margin:0 0 .5em}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.22em;
+  color:var(--brand);background:#eaf0ff;padding:.35em 1em;border-radius:100px;margin-bottom:1em;
+}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;background:rgba(247,248,252,.88);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),#7d5bf5 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.02em;
+}
+.nav{margin-left:auto;display:flex;gap:.2rem}
+.nav a{
+  padding:.5rem .85rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e9eeff;color:var(--brand-deep)}
+.nav a[aria-current="true"]{color:var(--brand-deep);background:#e9eeff}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,5rem) 0 clamp(2rem,5vw,4rem)}
+.hero::before{
+  content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(47,93,240,.16),rgba(242,107,46,.10) 55%,transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;position:relative}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);margin:0 0 .5em}
+.hero h1 span{color:var(--brand-deep)}
+.hero-lead{font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.6rem 0 1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.8rem 1.5rem;border-radius:12px;
+  font-weight:700;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,93,240,.32)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.fact b{display:block;font-size:1.35rem;color:var(--ink)}
+.fact span{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);transform:rotate(-1.1deg);transition:transform .5s}
+.hero-media:hover{transform:rotate(0) scale(1.01)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-chip{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.94);
+  padding:.55rem .95rem;border-radius:100px;font-size:.82rem;font-weight:700;
+  display:flex;align-items:center;gap:.45rem;box-shadow:var(--shadow);
+}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);flex:none}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.section-head p{max-width:46em;margin-bottom:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* feature grid */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.15rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cdd8ff}
+.feature-icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:#eef2ff;color:var(--brand-deep);font-size:1.15rem;font-weight:800;margin-bottom:.9rem;
+}
+.feature:nth-child(2n) .feature-icon{background:var(--accent-soft);color:#c2470f}
+.feature p{margin-bottom:0;font-size:.94rem}
+
+/* filter / tools */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tag{
+  padding:.45rem 1.05rem;border-radius:100px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;margin-left:auto;min-width:min(260px,100%)}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:100px;border:1px solid var(--line);
+  background:#fff;font:inherit;font-size:.9rem;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,93,240,.14)}
+.search-box::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem}
+
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:1.15rem}
+.tool{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.tool:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.tool-thumb{position:relative;overflow:hidden;background:#e8ecf7}
+.tool-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.tool:hover .tool-thumb img{transform:scale(1.06)}
+.tool-badge{position:absolute;top:.7rem;left:.7rem;background:rgba(22,24,31,.78);color:#fff;font-size:.72rem;font-weight:700;padding:.25rem .65rem;border-radius:100px}
+.tool-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.tool-body h3{margin:0;font-size:1.02rem}
+.tool-body p{margin:0;font-size:.88rem;color:var(--muted);flex:1}
+.tool-meta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);padding-top:.4rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.82rem;font-weight:700;color:var(--muted);
+  padding:.3rem .65rem;border-radius:100px;border:1px solid var(--line);transition:.2s;
+}
+.like-btn:hover{border-color:#ffb499;color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:#ffc7ab;color:#c2470f}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* workflow */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.15rem;counter-reset:s}
+.step{position:relative;padding:1.5rem 1.4rem 1.4rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);transition:transform .22s,box-shadow .22s}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:2.2rem;font-weight:800;color:#dfe5f8;display:block;line-height:1;margin-bottom:.5rem;
+}
+.step h3{margin-bottom:.35rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem}
+
+/* split showcase */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.split-media img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.split ul{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.split ul li{display:flex;gap:.7rem;font-size:.94rem;color:var(--ink-soft)}
+.split ul li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:#e6ecff;color:var(--brand-deep);font-size:.78rem;font-weight:800;display:grid;place-items:center}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,#1c2754,#2f5df0 60%,#5b7dff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem);
+  box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff}
+.band p{color:rgba(255,255,255,.86)}
+.band-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;margin-top:1.6rem}
+.band-grid div b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+.band-grid div span{font-size:.86rem;color:rgba(255,255,255,.78)}
+
+/* news */
+.news-list{display:grid;gap:1rem}
+.news{
+  display:grid;grid-template-columns:104px 1fr auto;gap:1.1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.news:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.news-date{background:#eef2ff;border-radius:12px;text-align:center;padding:.6rem .3rem;font-weight:700;color:var(--brand-deep)}
+.news-date span{display:block;font-size:.72rem;font-weight:600;color:var(--muted)}
+.news h3{margin:0 0 .2rem;font-size:1rem}
+.news p{margin:0;font-size:.88rem;color:var(--muted)}
+.news-tag{font-size:.76rem;font-weight:700;color:var(--accent);white-space:nowrap}
+
+/* faq */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1.05rem 1.2rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s;
+}
+.faq-q:hover{background:#f2f5ff}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.92rem;margin:.2rem 0 1.1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* footer */
+.site-footer{background:#12141b;color:#c7ccdb;padding:3rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:2rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.9rem;color:#a9b0c4;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.site-footer p{color:#8f96ab;font-size:.9rem}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid #232734;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d8496;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;box-shadow:var(--shadow-lg);font-size:1.1rem;
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:100px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.28s;z-index:90;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,20,27,.55);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;padding:1.8rem;width:min(520px,100%);box-shadow:var(--shadow-lg);
+  transform:translateY(14px) scale(.98);transition:.25s;
+}
+.modal-backdrop.show .modal{transform:none}
+.modal h3{margin-top:0}
+.modal-close{float:right;font-size:1.3rem;color:var(--muted);line-height:1}
+.field{display:grid;gap:.4rem;margin-bottom:1rem}
+.field label{font-size:.86rem;font-weight:700;color:var(--ink-soft)}
+.field input,.field textarea{
+  padding:.65rem .85rem;border-radius:10px;border:1px solid var(--line);font:inherit;font-size:.92rem;
+}
+.field input:focus,.field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,93,240,.14)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{transform:none;order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .split-media{order:-1}
+}
+@media (max-width:768px){
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:.15rem;padding:.7rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .8rem;font-size:1rem}
+  .search-box{margin-left:0;width:100%}
+  .news{grid-template-columns:1fr;}
+  .news-date{display:flex;gap:.5rem;align-items:center;justify-content:center;padding:.4rem}
+  .news-date span{display:inline}
+  .hero-facts{gap:1rem}
+}
+@media (max-width:520px){
+  .footer-grid{grid-template-columns:1fr}
+  .band{padding:1.5rem}
+  .tool-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="九7制片厂传媒免费版首页">
+      <span class="logo-mark" aria-hidden="true">九7</span>
+      九7制片厂传媒免费版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#advantages">平台优势</a>
+      <a href="#tools">创作工具</a>
+      <a href="#workflow">制作流程</a>
+      <a href="#scenes">适用场景</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">在线影视制作 · 免费版开放</span>
+        <h1 id="heroTitle">九7制片厂传媒免费版<br>让每一支影片都有<span>电影级质感</span></h1>
+        <p class="hero-lead">
+          九7制片厂传媒免费版是一款面向内容创作者的在线影视制作平台，把剪辑、片头模板、免费高清片源、团队协作装进一个浏览器窗口。无需高配机器，不必反复切换软件，打开网页即可开始从素材整理到成片导出的完整流程。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">浏览创作工具</a>
+          <a class="btn btn-ghost" href="#workflow">查看制作流程</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><b>1200+</b><span>免费可商用片源</span></div>
+          <div class="fact"><b>86 款</b><span>片头与转场模板</span></div>
+          <div class="fact"><b>4K</b><span>最高导出分辨率</span></div>
+          <div class="fact"><b>0 元</b><span>基础功能长期开放</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70"
+             alt="九7制片厂传媒免费版在线影视制作界面与片场拍摄场景" width="900" height="675" loading="eager" decoding="async">
+        <span class="hero-chip"><span class="dot" aria-hidden="true"></span>免费版今日已更新 18 个模板</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages" aria-labelledby="advTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">为什么选择我们</span>
+          <h2 id="advTitle">平台优势：把制片厂的专业流程搬进浏览器</h2>
+          <p>从一支三十秒短视频到一部十分钟微电影，九7制片厂传媒免费版用统一的时间线逻辑与素材库管理，帮助独立博主、校园社团、小型工作室和品牌方在同样的起跑线上出发。</p>
+        </div>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">影</div>
+          <h3>浏览器端剪辑</h3>
+          <p>时间线支持多轨道、关键帧与变速曲线，打开网页即可剪辑，不必安装动辄数 GB 的桌面软件，低配笔记本与平板也能顺畅预览。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">源</div>
+          <h3>免费高清片源库</h3>
+          <p>超过一千二百条经过授权的航拍、街景、空镜与人物素材，按情绪与场景分类，拖入时间线即可使用，导出作品无需额外授权费用。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">模</div>
+          <h3>结构化片头模板</h3>
+          <p>品牌片头、纪实字幕条、访谈下三分之一、社媒竖版开场等模板全部可改文字与配色，替换占位内容就能生成风格统一的成套包装。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">协</div>
+          <h3>多人实时协作</h3>
+          <p>为项目添加成员与角色权限，导演、剪辑、配乐可以同时在线，批注直接落在时间线时间码上，省去来回传输工程文件的时间成本。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">音</div>
+          <h3>智能音频处理</h3>
+          <p>一键降噪、自动响度均衡与字幕对位，采访与口播类内容在嘈杂环境录制后依然清晰，无需另开音频软件反复调整。</p>
+        </article>
+        <article class="feature">
+          <div class="feature-icon" aria-hidden="true">出</div>
+          <h3>多端适配导出</h3>
+          <p>横屏长视频、竖屏短视频、方图与影院宽银幕可一键切换画幅，自动生成封面候选帧，导出的成片直接满足主流平台上传规范。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">创作工具与模板</span>
+          <h2 id="toolsTitle">按内容类型挑选你的免费版创作组件</h2>
+          <p>使用下方标签快速筛选，或在搜索框中输入关键词实时过滤。点击爱心可以为你常用的组件点赞，点赞数将作为我们后续优化排期的参考。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="模板分类筛选">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="片头" aria-pressed="false">片头包装</button>
+        <button class="tag" data-filter="字幕" aria-pressed="false">字幕与花字</button>
+        <button class="tag" data-filter="片源" aria-pressed="false">免费片源</button>
+        <button class="tag" data-filter="转场" aria-pressed="false">转场调色</button>
+        <div class="search-box">
+          <input type="search" id="toolSearch" placeholder="搜索工具或模板名称" aria-label="搜索工具或模板">
+        </div>
+      </div>
+
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool" data-cat="片头" data-name="影院级片头包装">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=60" alt="影院级片头包装模板的放映厅光影效果" width="600" height="375" loading="lazy">
+            <span class="tool-badge">片头</span>
+          </div>
+          <div class="tool-body">
+            <h3>影院级片头包装</h3>
+            <p>金色光栅与丝网质感开场，适合纪录片与品牌年度片，标题文字可逐字替换。</p>
+            <div class="tool-meta">
+              <span>3.2K 人使用</span>
+              <button class="like-btn" data-likes="482" aria-pressed="false">♥ <span>482</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="字幕" data-name="访谈下三分之一字幕条">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=600&q=60" alt="访谈节目下三分之一字幕条模板的人像画面" width="600" height="375" loading="lazy">
+            <span class="tool-badge">字幕</span>
+          </div>
+          <div class="tool-body">
+            <h3>访谈下三分之一字幕条</h3>
+            <p>姓名、职务与说明文字自动分层，支持批量导入名册，适配人物访谈与人物短片。</p>
+            <div class="tool-meta">
+              <span>2.8K 人使用</span>
+              <button class="like-btn" data-likes="356" aria-pressed="false">♥ <span>356</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="片源" data-name="城市航拍免费片源">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=600&q=60" alt="城市航拍免费片源中的天际线与道路" width="600" height="375" loading="lazy">
+            <span class="tool-badge">片源</span>
+          </div>
+          <div class="tool-body">
+            <h3>城市航拍免费片源</h3>
+            <p>夜间霓虹、清晨薄雾与高速车流三类素材，1080P 与 4K 双规格可选。</p>
+            <div class="tool-meta">
+              <span>5.1K 人使用</span>
+              <button class="like-btn" data-likes="617" aria-pressed="false">♥ <span>617</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="转场" data-name="胶片质感转场包">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=60" alt="胶片质感转场包演示中的电影放映设备" width="600" height="375" loading="lazy">
+            <span class="tool-badge">转场</span>
+          </div>
+          <div class="tool-body">
+            <h3>胶片质感转场包</h3>
+            <p>包含漏光、颗粒、划痕与液化四组共十八段转场，自动匹配前后片段色调。</p>
+            <div class="tool-meta">
+              <span>1.9K 人使用</span>
+              <button class="like-btn" data-likes="274" aria-pressed="false">♥ <span>274</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="片头" data-name="竖版短视频开场">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=60" alt="竖版短视频开场模板的手持拍摄画面" width="600" height="375" loading="lazy">
+            <span class="tool-badge">片头</span>
+          </div>
+          <div class="tool-body">
+            <h3>竖版短视频开场</h3>
+            <p>九比十六画幅专用，标题弹出与音效打包，三秒内建立观众注意力。</p>
+            <div class="tool-meta">
+              <span>4.4K 人使用</span>
+              <button class="like-btn" data-likes="521" aria-pressed="false">♥ <span>521</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="字幕" data-name="综艺花字动效组">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=600&q=60" alt="综艺花字动效组中的舞台灯光与演员身影" width="600" height="375" loading="lazy">
+            <span class="tool-badge">字幕</span>
+          </div>
+          <div class="tool-body">
+            <h3>综艺花字动效组</h3>
+            <p>手绘气泡、拟声字与抖动强调三类花字，适合生活类与探店类视频。</p>
+            <div class="tool-meta">
+              <span>2.1K 人使用</span>
+              <button class="like-btn" data-likes="303" aria-pressed="false">♥ <span>303</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="片源" data-name="自然空镜免费片源">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=60" alt="自然空镜免费片源中的森林与晨雾" width="600" height="375" loading="lazy">
+            <span class="tool-badge">片源</span>
+          </div>
+          <div class="tool-body">
+            <h3>自然空镜免费片源</h3>
+            <p>山川、湖面、麦田与雪景共八组空镜，可用于开场铺垫与情绪留白。</p>
+            <div class="tool-meta">
+              <span>3.9K 人使用</span>
+              <button class="like-btn" data-likes="448" aria-pressed="false">♥ <span>448</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-cat="转场" data-name="暖调胶片调色预设">
+          <div class="tool-thumb">
+            <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=600&q=60" alt="暖调胶片调色预设示范的夕阳街景" width="600" height="375" loading="lazy">
+            <span class="tool-badge">转场</span>
+          </div>
+          <div class="tool-body">
+            <h3>暖调胶片调色预设</h3>
+            <p>降低高光、提升暗部暖度，接近经典胶片观感，附亮度与肤色保护开关。</p>
+            <div class="tool-meta">
+              <span>1.6K 人使用</span>
+              <button class="like-btn" data-likes="229" aria-pressed="false">♥ <span>229</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的模板，试试更换关键词或选择「全部」分类。</p>
+    </div>
+  </section>
+
+  <section id="workflow" aria-labelledby="workflowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">四步完成一支片</span>
+          <h2 id="workflowTitle">九7制片厂传媒免费版的制作流程</h2>
+          <p>免费版保留完整的生产链路，只在并发人数和导出时长上做合理限制，个人与小型团队可以长期稳定使用。</p>
+        </div>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>建项目与导入素材</h3>
+          <p>选择画幅与帧率创建项目，手机、相机与云盘素材可批量导入，自动按拍摄日期与设备归类，避免素材混乱。</p>
+        </article>
+        <article class="step">
+          <h3>粗剪与结构搭建</h3>
+          <p>用故事板视图梳理段落顺序，标记废弃片段，先把叙事骨架搭稳，再进入精剪环节，效率提升明显。</p>
+        </article>
+        <article class="step">
+          <h3>包装与音频精修</h3>
+          <p>套用片头与字幕模板，统一配色与字体层级；音频轨自动响度均衡，人声与配乐比例一键校准。</p>
+        </article>
+        <article class="step">
+          <h3>审片与多端导出</h3>
+          <p>生成审片链接收集批注，修改完成后按目标平台批量导出，竖版横版同步输出，封面帧自动候选。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="bandTitle">
+    <div class="wrap">
+      <div class="band">
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">创作者数据</span>
+        <h2 id="bandTitle">免费版也在认真对待每一帧画面</h2>
+        <p>我们不把免费版当作体验入口，而是把它当作面向长期创作者的稳定工作台。过去一年里，平台上的独立创作者累计完成了数以万计的成片，这些作品出现在个人主页、校园活动与品牌社交账号中。</p>
+        <div class="band-grid">
+          <div><b>9.8 万</b><span>累计注册创作者</span></div>
+          <div><b>31 万</b><span>导出成片数量</span></div>
+          <div><b>1200+</b><span>免费可商用片源</span></div>
+          <div><b>4.7 / 5</b><span>用户满意度评分</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">适用场景</span>
+          <h2 id="scenesTitle">谁在用九7制片厂传媒免费版</h2>
+          <p>不同身份的创作者对影视制作的需求并不相同：有人需要在半天内交出成片，有人希望反复打磨一支作品。平台通过模板与自定义的取舍，尽量照顾这两类节奏。</p>
+        </div>
+      </div>
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="九7制片厂传媒免费版用户在片场讨论拍摄方案" width="900" height="720" loading="lazy">
+        </div>
+        <div>
+          <h3>从个人博主到小型团队</h3>
+          <p>独立创作者最缺的是时间，小型团队最缺的是协同。九7制片厂传媒免费版把两件事放在同一套流程里：个人可以靠模板快速完成，团队可以用批注与版本记录减少沟通损耗。</p>
+          <ul>
+            <li><strong>内容博主：</strong>竖版短视频与口播内容可批量套用字幕与花字，单条制作时间明显缩短。</li>
+            <li><strong>校园社团：</strong>活动记录与宣传片使用同一套项目结构，成员交接不需要重新熟悉工具。</li>
+            <li><strong>品牌市场部：</strong>片头尾板统一品牌色，产品讲解与访谈视频保持一致的视觉语言。</li>
+            <li><strong>影视爱好者：</strong>免费片源让短片创作不再受限于拍摄条件，可以专注在叙事与剪辑节奏上。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">动态资讯</span>
+          <h2 id="newsTitle">平台近期动态与制作观察</h2>
+          <p>这里记录九7制片厂传媒免费版的功能更新、片源上新情况，以及我们在与创作者交流中整理出的实用经验。</p>
+        </div>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <div class="news-date">03<span>2026-12</span></div>
+          <div>
+            <h3>免费片源库新增秋季城市与夜景素材 86 条</h3>
+            <p>本次上新的片源侧重低照度环境下的画质表现，已在时间线上补充对应的降噪参考值，方便夜景剪辑直接使用。</p>
+          </div>
+          <span class="news-tag">片源上新</span>
+        </article>
+        <article class="news">
+          <div class="news-date">21<span>2026-11</span></div>
+          <div>
+            <h3>时间线批注支持按角色筛选，审片更聚焦</h3>
+            <p>导演与剪辑可以只查看与自身角色相关的批注，历史批注保留时间码定位，点击即可回到对应画面。</p>
+          </div>
+          <span class="news-tag">功能更新</span>
+        </article>
+        <article class="news">
+          <div class="news-date">08<span>2026-11</span></div>
+          <div>
+            <h3>创作者访谈：一支十分钟纪录片如何用免费版完成</h3>
+            <p>一位独立导演分享了他从素材整理到成片导出的完整路径，重点谈到了免费片源在空镜段落中的替代作用。</p>
+          </div>
+          <span class="news-tag">创作经验</span>
+        </article>
+        <article class="news">
+          <div class="news-date">26<span>2026-10</span></div>
+          <div>
+            <h3>音频响度均衡算法升级，人声清晰度进一步提升</h3>
+            <p>新版本对嘈杂环境录制的人声做了更细分的处理，访谈类内容在不开专业音频软件的情况下也能达到可用水平。</p>
+          </div>
+          <span class="news-tag">技术升级</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">常见问题</span>
+          <h2 id="faqTitle">关于九7制片厂传媒免费版</h2>
+          <p>以下问题来自创作者在使用过程中最常提到的疑问，点击问题即可展开查看说明。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费版和付费版的区别是什么？</button>
+          <div class="faq-a"><p>免费版保留完整的剪辑、模板、片源与协作基础能力，主要在单个项目成员数量、4K 导出时长与云端存储空间上有所限制。对于个人创作者和小型团队，免费版通常已经足够应对日常产出。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">免费片源用于商业项目需要额外授权吗？</button>
+          <div class="faq-a"><p>片源库中标注为「免费可商用」的素材可以直接用于商业作品，无需额外付费。少数涉及肖像或特殊场景的素材会在详情页单独标注使用范围，选用前建议查看素材说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">对电脑配置有要求吗？</button>
+          <div class="faq-a"><p>所有渲染在云端完成，本地只需要浏览器。预览阶段会依据设备性能自动调整画质，低配笔记本和平板也能正常操作时间线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队协作最多可以添加多少人？</button>
+          <div class="faq-a"><p>免费版单个项目支持三人协作，包含项目所有者。角色分为管理员、剪辑与审阅，审阅角色只能查看与批注，不能修改时间线内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片导出后还能继续修改吗？</button>
+          <div class="faq-a"><p>可以。项目工程会保留在云端，导出的是成片文件而非工程本身。随时可以回到项目继续调整，重新导出时不会影响已有成片。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">投稿与合作</span>
+          <h2 id="contactTitle">把你的作品或建议交给我们</h2>
+          <p>九7制片厂传媒免费版长期开放创作者投稿与功能建议通道。无论是想展示作品、反馈使用体验，还是希望参与到平台模板共建中，都可以通过下方入口与团队取得联系。</p>
+        </div>
+      </div>
+      <div class="panel" style="padding:clamp(1.4rem,3vw,2.2rem)">
+        <div class="features" style="gap:1rem">
+          <div>
+            <h3>作品投稿</h3>
+            <p>提交你的影片链接与创作说明，入选作品将有机会获得专题推荐。</p>
+            <button class="btn btn-primary" id="openSubmit">进入投稿入口</button>
+          </div>
+          <div>
+            <h3>功能建议</h3>
+            <p>告诉我们你在剪辑过程中遇到的阻碍，团队会按反馈热度安排后续迭代。</p>
+            <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+          </div>
+          <div>
+            <h3>联系信息</h3>
+            <p>邮箱：hello@jiuqi-films.example<br>工作地址：浙江省杭州市滨江区江南大道</p>
+            <button class="btn btn-ghost" id="shareTip">分享给同行</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">九7</span>
+          九7制片厂传媒免费版
+        </a>
+        <p style="margin-top:.9rem">面向内容创作者的在线影视制作平台，提供剪辑、免费高清片源、片头模板与团队协作能力，让专业级制作变得触手可及。</p>
+      </div>
+      <div>
+        <h3>平台栏目</h3>
+        <ul>
+          <li><a href="#advantages">平台优势</a></li>
+          <li><a href="#tools">创作工具</a></li>
+          <li><a href="#workflow">制作流程</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源中心</h3>
+        <ul>
+          <li><a href="#tools">免费片源库</a></li>
+          <li><a href="#tools">片头模板</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <ul>
+          <li><a href="#contact">投稿与合作</a></li>
+          <li><a href="#contact">功能建议</a></li>
+          <li><a href="#contact">联系团队</a></li>
+          <li><a href="#faq">授权说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九7制片厂传媒免费版 · 保留所有权利</span>
+      <span>让每一次剪辑，都更接近你心里的画面</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭投稿弹窗">✕</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写作品信息后提交，团队会在三个工作日内查看并回复。</p>
+    <form id="submitForm">
+      <div class="field">
+        <label for="subName">创作者名称</label>
+        <input id="subName" type="text" required placeholder="请输入名称或昵称">
+      </div>
+      <div class="field">
+        <label for="subLink">作品链接</label>
+        <input id="subLink" type="url" required placeholder="https://">
+      </div>
+      <div class="field">
+        <label for="subDesc">作品说明</label>
+        <textarea id="subDesc" rows="3" placeholder="简单描述创作思路与使用到的功能"></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交作品</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && nav.classList.contains('open')){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop <= pos) idx = i; });
+    links.forEach(function(a,i){
+      if(i === idx) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.tool'));
+  var search = document.getElementById('toolSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var nameTxt = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || nameTxt.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      currentFilter = t.getAttribute('data-filter');
+      tags.forEach(function(x){ x.setAttribute('aria-pressed', x === t ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = parseInt(btn.getAttribute('data-likes'), 10);
+      n = pressed ? n - 1 : n + 1;
+      btn.setAttribute('data-likes', n);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.querySelector('span').textContent = n;
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制到剪贴板'); })
+        .catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareTip').addEventListener('click', function(){
+    showToast('已准备好分享文案，欢迎转发给同行创作者');
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('subName').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('投稿已提交，感谢你的分享');
+    this.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+    syncNav();
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+  syncNav();
+})();
+</script>
+</body>
+</html>
